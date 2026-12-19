@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Yaw</string>
+    <string name="accessibility_service_label">Yaw</string>
+    <string name="accessibility_service_description">Only after you pick apps and state a purpose, takes one screenshot every few minutes while you use those apps and asks the vision model you configured whether the screen still serves that purpose. It does not read page text or keep screenshots.</string>
+</resources>

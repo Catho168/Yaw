@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">偏航</string>
+    <string name="accessibility_service_label">偏航</string>
+    <string name="accessibility_service_description">仅在你使用所选应用并声明目的后，每隔几分钟截取一次屏幕，交给你配置的视觉模型判断是否偏离目的。不读取页面文字，不保存截图。</string>
+</resources>
